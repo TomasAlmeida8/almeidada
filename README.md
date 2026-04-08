@@ -1,4 +1,4 @@
-# Almeidada
+# Almeidada 
 
 Small Pokemon-inspired bachelor party tracker built with Next.js for Vercel.
 
